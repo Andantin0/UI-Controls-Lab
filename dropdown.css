@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #E6F4EA;
+  color: #1E3A1E;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #A7D7A9;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #14532D;
+}
+
+.back-arrow {
+  position: absolute;
+  left: 1rem;
+  font-size: 2rem;
+  text-decoration: none;
+  color: #14532D;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.back-arrow:hover {
+  color: #059669;
+}
+
+main {
+  flex: 1;
+}
+
+.example {
+  background: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.example h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #14532D;
+}
+
+.example p {
+  text-align: justify;
+  line-height: 1.6;
+  color: #1F2937;
+}
+
+.dropdown-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dropdown-group label {
+  font-weight: 600;
+  color: #14532D;
+}
+
+.dropdown-group select {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #86B98F;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background-color: #FFFFFF;
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dropdown-group select:focus {
+  outline: none;
+  border-color: #34D399;
+  box-shadow: 0 0 6px rgba(52, 211, 153, 0.6);
+}
+
+footer {
+  background-color: #A7D7A9;
+  padding: 1.5rem;
+  text-align: left;
+  font-size: 1rem;
+  color: #1F2937;
+  border-top: 1px solid #86B98F;
+  font-weight: 600;
+  flex-shrink: 0;
+}

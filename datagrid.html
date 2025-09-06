@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Grid - ПДР</title>
+  <link rel="stylesheet" href="datagrid.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="back-arrow">←</a>
+    <h1>Data Grid</h1>
+  </header>
+
+  <main>
+    <div class="example-container">
+      <section class="example">
+        <h3>Порушення ПДР за перший тиждень січня</h3>
+        <table class="data-grid">
+          <thead>
+            <tr>
+              <th>Дата</th>
+              <th>Тип порушення</th>
+              <th>Опис</th>
+              <th>Категорія</th>
+              <th>Штраф</th>
+              <th>Баланс штрафів</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01-01-2025</td>
+              <td>Порушення швидкості</td>
+              <td>Перевищення швидкості у місті</td>
+              <td>Штраф</td>
+              <td>$50</td>
+              <td>$50</td>
+            </tr>
+            <tr>
+              <td>02-01-2025</td>
+              <td>Паркування</td>
+              <td>Паркування у забороненому місці</td>
+              <td>Штраф</td>
+              <td>$30</td>
+              <td>$80</td>
+            </tr>
+            <tr>
+              <td>03-01-2025</td>
+              <td>ПДР</td>
+              <td>Проїзд на червоне світло</td>
+              <td>Штраф</td>
+              <td>$100</td>
+              <td>$180</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="example">
+      <p>
+        Data Grid - це таблиця даних, що дозволяє користувачеві переглядати структуровану інформацію 
+        у вигляді рядків та стовпців, які дозволяють користувачам переглядати, сортувати, 
+        фільтрувати та іноді редагувати дані. Часто це таблична макетка із заголовками для стовпців та 
+        рядків комірок даних. Також часто включає такі функції, як сортування та нумерація сторінок.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 | IП-33 Lodatko Oleksandr</p>
+  </footer>
+
+  <script src="datagrid.js"></script>
+</body>
+</html>

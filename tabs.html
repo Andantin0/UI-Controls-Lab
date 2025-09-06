@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabs</title>
+  <link rel="stylesheet" href="tabs.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="back-arrow">←</a>
+    <h1>Tabs</h1>
+  </header>
+
+  <main>
+    <div class="example-container">
+      <section class="example">
+        <h3>Загальні положення ПДР України</h3>
+
+        <div class="tabs">
+          <div role="tablist" aria-labelledby="tablist-1" class="manual">
+            <button id="tab-1" type="button" role="tab" aria-selected="true" aria-controls="tabpanel-1">
+              <span class="focus">Безпечна дистанція</span>
+            </button>
+            <button id="tab-2" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-2" tabindex="-1">
+              <span class="focus">Безпечний інтервал</span>
+            </button>
+            <button id="tab-3" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-3" tabindex="-1">
+              <span class="focus">ДТП</span>
+            </button>
+            <button id="tab-4" type="button" role="tab" aria-selected="false" aria-controls="tabpanel-4" tabindex="-1">
+              <span class="focus">Перехрестя</span>
+            </button>
+          </div>
+
+          <div id="tabpanel-1" role="tabpanel" aria-labelledby="tab-1">
+            <p>
+              Безпечна дистанція - відстань до транспортного засобу, що рухається попереду по тій самій смузі, 
+              яка у разі його раптового гальмування або зупинки дасть можливість водієві транспортного засобу, 
+              що рухається позаду, запобігти зіткненню без здійснення будь-якого маневру.  
+            </p>
+          </div>
+          <div id="tabpanel-2" role="tabpanel" aria-labelledby="tab-2" class="is-hidden">
+            <p>
+              Безпечний інтервал - відстань між боковими частинами транспортних засобів, 
+              що рухаються, або між ними та іншими об'єктами, за якої гарантована безпека 
+              дорожнього руху.
+            </p>
+          </div>
+          <div id="tabpanel-3" role="tabpanel" aria-labelledby="tab-3" class="is-hidden">
+            <p>
+              Дорожньо-транспортна пригода - подія, що сталася під час руху транспортного засобу, внаслідок якої загинули 
+              або поранені люди чи завдані матеріальні збитки.
+            </p>
+          </div>
+          <div id="tabpanel-4" role="tabpanel" aria-labelledby="tab-4" class="is-hidden">
+            <p>
+              Перехрестя — місце перехрещення, прилягання або розгалуження доріг на одному рівні, 
+              межею якого є уявні лінії між початком заокруглень країв проїзної частини кожної з доріг. 
+              Не вважається перехрестям місце прилягання до дороги виїзду з прилеглої території.  
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="example">
+      <p>
+        Вкладки (Tabs) - це елемент інтерфейсу, який дозволяє впорядковувати інформацію у компактній формі.  
+        Вміст поділяється на декілька розділів, і користувач може перемикатися між ними, натискаючи на відповідні заголовки вкладок.  
+        Такий підхід спрощує навігацію, економить місце на сторінці та робить інтерфейс більш зручним для сприйняття.  
+        Вкладки широко використовуються у веб-застосунках, формах налаштувань, профілях користувачів та інших інтерфейсах, де потрібно представити багато інформації без перевантаження сторінки.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 | IП-33 Lodatko Oleksandr</p>
+  </footer>
+
+  <script src="tabs.js"></script>
+</body>
+</html>

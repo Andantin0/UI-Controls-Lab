@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #E6F4EA;
+  color: #1E3A1E;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #A7D7A9;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #14532D;
+}
+
+.back-arrow {
+  position: absolute;
+  left: 1rem;
+  font-size: 2rem;
+  text-decoration: none;
+  color: #14532D;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.back-arrow:hover {
+  color: #059669;
+}
+
+main.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  flex: 1 0 auto;
+}
+
+.card {
+  background: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  color: #1E3A1E;
+  text-align: center;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 120px;
+  width: 150px;
+}
+
+.card h3 {
+  margin: 0;
+  text-align: center;
+}
+
+.card:hover {
+  background: #34D399;
+  color: #FFFFFF;
+  transform: translateY(-4px);
+}
+
+footer {
+  background-color: #A7D7A9;
+  padding: 1.5rem;
+  text-align: left;
+  font-size: 1rem;
+  color: #1F2937;
+  border-top: 1px solid #86B98F;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.example {
+  background: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.example h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #14532D;
+}
+
+.example p {
+  text-align: justify;
+  line-height: 1.6;
+  color: #1F2937;
+}
+
+.radio-container {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+main {
+  flex: 1;
+}
